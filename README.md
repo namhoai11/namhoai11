@@ -1,1 +1,1 @@
-<img src="assets/profile.svg" width="100%" alt="La Hoai Nam. iOS developer: Swift, SwiftUI, Swift Concurrency, SwiftData. Android developer: Kotlin, Jetpack Compose, Coroutines, Room. Information Systems graduate, UIT.">
+<img src="assets/profile.svg" width="100%" alt="La Hoai Nam, mobile developer, illustrated coding at a keyboard. iOS developer: Swift, SwiftUI, Swift Concurrency, SwiftData. Android developer: Kotlin, Jetpack Compose, Coroutines, Room. Information Systems graduate, UIT.">
